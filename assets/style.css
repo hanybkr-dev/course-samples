@@ -35,7 +35,7 @@ nav.links a:hover{color:#fff}
 .sample{background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden}
 .sample .head{padding:11px 13px 0;font-weight:700;font-size:15.5px}
 .sample .sub{padding:2px 13px 10px;color:var(--mut);font-size:13.5px}
-video{width:100%;display:block;background:#000;aspect-ratio:16/9}
+video{width:100%;height:auto;display:block;background:#000}
 .note{background:#0f2a1c;border:1px solid #1f5a38;color:#b9f3d0;border-radius:12px;padding:11px 13px;font-size:14.5px;margin:10px 0}
 .book{display:flex;gap:12px;align-items:center;flex-wrap:wrap}
 .book .info{flex:1;min-width:200px}
