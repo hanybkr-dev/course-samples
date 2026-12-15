@@ -42,3 +42,11 @@ video{width:100%;height:auto;display:block;background:#000}
 footer{border-top:1px solid var(--line);margin-top:26px;padding:20px 0;color:var(--mut);font-size:14.5px;text-align:center}
 footer b{color:var(--tx)}
 .floatwa{position:fixed;inset-inline-end:14px;bottom:14px;background:#25d366;color:#04220f;border-radius:50%;width:52px;height:52px;display:grid;place-items:center;font-size:24px;box-shadow:0 8px 22px rgba(0,0,0,.45);z-index:40}
+.lvl{border:1px solid var(--line);border-radius:12px;margin:8px 0;overflow:hidden}
+.lvl>summary{cursor:pointer;padding:12px 14px;background:var(--card2);font-weight:700;display:flex;justify-content:space-between;gap:10px;list-style:none;font-size:15.5px}
+.lvl>summary::-webkit-details-marker{display:none}
+.les{display:flex;align-items:center;gap:10px;padding:9px 14px;border-top:1px solid var(--line);font-size:15px;color:var(--mut)}
+.les .n{min-width:30px;height:22px;border-radius:6px;background:#0d1426;display:grid;place-items:center;font-size:12.5px;color:var(--mut);flex:none}
+.les .lock{margin-inline-start:auto;font-size:12.5px;color:#7f8bb0;flex:none}
+.pill{display:inline-block;font-size:12.5px;padding:2px 9px;border-radius:999px;background:#0d1426;border:1px solid var(--line);color:var(--mut);flex:none}
+.pill.p{background:#3a2a06;color:#ffd88a;border-color:#5a4207;margin-inline-start:auto}
